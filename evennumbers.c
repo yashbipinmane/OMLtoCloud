@@ -1,5 +1,5 @@
 #include <stdio.h>
-int a;
+int b;
 int main() {
     int n, i;
 
